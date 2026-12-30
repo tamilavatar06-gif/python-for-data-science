@@ -1,5 +1,3 @@
-# python-for-data-science
-My Python learning journey and Data Science projects.
 
 # Python for Data Science
 
