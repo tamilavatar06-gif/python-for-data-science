@@ -10,5 +10,5 @@ def calculator(a, b):
         print("Division: Cannot divide by zero")
 
 
-calculator(10, 5)
+calculator(10, 5) 
 
